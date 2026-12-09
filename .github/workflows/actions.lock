@@ -9,7 +9,7 @@ workflows:
         - 'codecov/codecov-action@v7.1.1'
         - 'dtolnay/rust-toolchain@v1'
         - 'giraffate/clippy-action@v1.0.1'
-        - 'taiki-e/install-action@v2.90.14'
+        - 'taiki-e/install-action@v2.90.15'
 dependencies:
     'actions-rust-lang/audit@v1.2.7':
         ref: 'v1.2.7'
@@ -50,8 +50,8 @@ dependencies:
         commit: 'sha1-13b9d32482f25d29ead141b79e7e04e7900281e0'
         owner_id: 17407489
         repo_id: 560300269
-    'taiki-e/install-action@v2.90.14':
-        ref: 'v2.90.14'
-        commit: 'sha1-b5eb9569a29786d1a546d194cfecdb4cb75a3814'
+    'taiki-e/install-action@v2.90.15':
+        ref: 'v2.90.15'
+        commit: 'sha1-b4a0145386adfac90a0e85917a881f5755a52721'
         owner_id: 43724913
         repo_id: 442947557
