@@ -14,7 +14,7 @@ maintenance = { status = "passively-maintained" }
 
 [dependencies]
 num-traits = { version = "0.2.19", default-features = false }
-serde = { version = "1.0.229", features = ["derive"], optional = true }
+serde = { version = "1.0.230", features = ["derive"], optional = true }
 
 [dev-dependencies]
 criterion = "0.8.2"
