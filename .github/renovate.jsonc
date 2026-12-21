@@ -26,6 +26,12 @@
 
   "packageRules": [
     {
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["num-traits", "num-rational", "num-bigint", "num-complex"],
+      "groupName": "num crates",
+      "separateMajorMinor": false
+    },
+    {
       "description": "Disable mise lock file maintenance",
       "matchManagers": ["mise"],
       "matchUpdateTypes": ["lockFileMaintenance"],
